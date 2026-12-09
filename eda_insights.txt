@@ -1,0 +1,7 @@
+1. 400 records: 250 CKD (62.5%) and 150 not-CKD (37.5%).
+2. Mean serum creatinine: CKD 4.41; not-CKD 0.87.
+3. Mean blood urea: CKD 72.39; not-CKD 32.80.
+4. Mean hemoglobin: CKD 10.65; not-CKD 15.19.
+5. Mean random blood glucose: CKD 175.42; not-CKD 107.72.
+6. Hypertension marked yes in 147 of 250 CKD-labelled records (58.8%).
+7. There are 1012 missing cells; missingness should be considered when interpreting comparisons.

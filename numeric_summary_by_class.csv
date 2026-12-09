@@ -1,0 +1,5 @@
+,age,age,age,bp,bp,bp,sg,sg,sg,al,al,al,su,su,su,bgr,bgr,bgr,bu,bu,bu,sc,sc,sc,sod,sod,sod,pot,pot,pot,hemo,hemo,hemo,pcv,pcv,pcv,wbcc,wbcc,wbcc,rbcc,rbcc,rbcc
+,count,mean,median,count,mean,median,count,mean,median,count,mean,median,count,mean,median,count,mean,median,count,mean,median,count,mean,median,count,mean,median,count,mean,median,count,mean,median,count,mean,median,count,mean,median,count,mean,median
+class,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+ckd,242,54.54,59.0,240,79.62,80.0,208,1.01,1.01,209,1.72,2.0,206,0.77,0.0,212,175.42,143.5,237,72.39,53.0,238,4.41,2.25,168,133.9,136.0,167,4.88,4.3,204,10.65,10.9,183,32.94,33.0,151,9069.54,8800.0,126,3.95,3.9
+notckd,149,46.52,46.0,148,71.35,70.0,145,1.02,1.02,145,0.0,0.0,145,0.0,0.0,144,107.72,107.5,144,32.8,33.0,145,0.87,0.9,145,141.73,141.0,145,4.34,4.5,144,15.19,15.0,146,46.34,46.0,143,7705.59,7500.0,143,5.38,5.3
